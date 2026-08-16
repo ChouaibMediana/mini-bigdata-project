@@ -1,0 +1,12 @@
+docker run -it --rm ^
+  --name spark ^
+  --network mini-bigdata-project_default ^
+  -v "%cd%\spark\jobs:/opt/spark/jobs" ^
+  spark:latest bash
+
+
+  APRES en lance script 
+  /opt/spark/bin/spark-submit /opt/spark/jobs/process_sales.py
+
+
+  docker exec -it namenode bash

@@ -1,0 +1,20 @@
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Airflow runtime
+airflow/logs/
+airflow/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
